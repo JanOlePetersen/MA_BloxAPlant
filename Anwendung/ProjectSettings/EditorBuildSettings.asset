@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/Aufgabe1.unity
+    guid: 7a2791f2d7f2c6f41abe88eb0c00e1ad
+  - enabled: 0
+    path: Assets/Scenes/Aufgabe2.unity
+    guid: 2ba3fcadbfae3624ca0dbb207466c416
+  - enabled: 0
+    path: Assets/Scenes/Aufgabe3.unity
+    guid: 570a076c7058b6c428b990fa5232d8b5
+  - enabled: 0
+    path: Assets/Scenes/Aufgabe4.unity
+    guid: d72e292c3d5cc064086488e031eea144
+  - enabled: 0
+    path: Assets/Scenes/OldScenes/TestScene.unity
+    guid: 0c678f00c905dae43ab0b607a6f426cc
+  - enabled: 1
+    path: Assets/Scenes/Demo.unity
+    guid: 2e734e3436443be47a70706cda9684fe
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 013955135a7aef941a3afc81534a9e39, type: 2}
+    WebXR.Settings: {fileID: 11400000, guid: bed7d826235f24048ae060d00ab630cc, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9ea3e74d09e462440b1ec963b07e8180, type: 2}
